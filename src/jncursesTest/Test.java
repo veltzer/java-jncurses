@@ -31,7 +31,7 @@ public class Test {
 			Jncurses.refresh();
 			try {
 				Thread.sleep(1000);
-			} catch(Exception e) {
+			} catch(InterruptedException e) {
 				throw new RuntimeException(e);
 			}
 		}
