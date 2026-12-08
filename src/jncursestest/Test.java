@@ -1,4 +1,4 @@
-package jncursesTest;
+package jncursestest;
 
 /**
  * TODO:

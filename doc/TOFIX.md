@@ -15,4 +15,4 @@ Findings from a code scan on 2026-10-04.
 - `TODO:9` and `TODO:14` - items about `Makefile.ac`, `Makefile.in` and autoconf refer to the removed autotools build; drop them.
 - `config/deps.lua:3-12` - `PACKAGES` (`swig-examples`, `swig-doc`, `gcc-doc`) is not read by anything (no template or build file references `deps.lua`); system deps now live in `rsconstruct.toml:37-38`. Delete the file.
 - `rsconstruct.toml:38` - `libncursesw5-dev` is a virtual name with no candidate on Ubuntu 26.04 (apt resolves it to `libncurses-dev`, as the CI log shows); use `libncurses-dev` directly.
-- `src/jncursesTest/Test.java:26-38` - `endwin()` is not called if anything throws inside the loop, leaving the terminal in curses mode (the file's own TODO at line 6); wrap the loop in `try { ... } finally { Jncurses.endwin(); }`.
+- `src/jncursestest/Test.java:26-38` - `endwin()` is not called if anything throws inside the loop, leaving the terminal in curses mode (the file's own TODO at line 6); wrap the loop in `try { ... } finally { Jncurses.endwin(); }`.
