@@ -26,6 +26,11 @@ strict = true
 src_dirs = ["doc"]
 src_files = ["README.md"]
 
+# spell-check the Markdown that rumdl lints (accepted words: .zspell-words)
+[processor.checker.zspell]
+src_dirs = ["doc"]
+src_files = ["README.md"]
+
 [processor.checker.taplo]
 src_files = [".ruff.toml", ".rumdl.toml", "pyproject.toml", "rsconstruct.toml"]
 
